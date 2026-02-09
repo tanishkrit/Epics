@@ -1,0 +1,5 @@
+Django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+# openai  # Uncomment when you stick in your API key

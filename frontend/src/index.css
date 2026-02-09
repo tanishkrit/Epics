@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* ===== Base Styles ===== */
+@layer base {
+  :root {
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #3498db;
+    --bg-color: #ecf0f1;
+    --text-color: #333;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ===== Legacy styles for existing pages (Login, Dashboard, etc.) ===== */
+.dashboard-container,
+.login-container,
+.register-container {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    margin-top: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input,
+textarea,
+select {
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.complaint-card {
+    border: 1px solid #eee;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+    background: #fff;
+    list-style: none;
+}
+
+.status-pending {
+    border-left: 5px solid orange;
+}
+
+.status-in_action {
+    border-left: 5px solid blue;
+}
+
+.status-resolved {
+    border-left: 5px solid green;
+}
+
+.verify-btn {
+    background-color: green;
+    margin-top: 0.5rem;
+}
